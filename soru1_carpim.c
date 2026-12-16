@@ -1,8 +1,8 @@
+// Bu program üç tam sayının çarpımını hesaplar.
+#include <stdio.h>
 
 int main(void)
 {
-
-
     printf("Lütfen üç tam sayı giriniz: ");
 
     int x = 0;
