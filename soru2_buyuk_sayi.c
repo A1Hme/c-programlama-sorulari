@@ -11,15 +11,15 @@ int main(void)
     scanf("%d %d", &sayi1, &sayi2);
 
     if (sayi1 > sayi2) {
-        printf("%d is larger.\n", sayi1);
+        printf("%d daha büyüktür.\n", sayi1);
     }
 
     if (sayi2 > sayi1) {
-        printf("%d is larger.\n", sayi2);
+        printf("%d daha büyüktür.\n", sayi2);
     }
 
     if (sayi1 == sayi2) {
-        printf("These numbers are equal.\n");
+        printf("Bu sayılar eşittir.\n");
     }
 
     return 0;

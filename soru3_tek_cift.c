@@ -10,11 +10,11 @@ int main(void)
     scanf("%d", &number);
 
     if (number % 2 == 0) {
-        printf("The number is even.\n");
+        printf("Sayı çifttir.\n");
     }
 
     if (number % 2 != 0) {
-        printf("The number is odd.\n");
+        printf("Sayı tektir.\n");
     }
 
     return 0;
